@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    background: #0b1a3a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* container */
+.container {
+    position: relative;
+    width: 500px;
+    height: 500px;
+}
+
+/* coração */
+.heart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: pre;
+    font-size: 8px;
+    line-height: 8px;
+    color: #ff4d6d;
+    font-family: monospace;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.1); }
+    100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* fotos estilo Instagram */
+.photo {
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    padding: 6px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* posições */
+.photo1 { top: -70px; left: 50%; transform: translateX(-50%); }
+.photo2 { bottom: -70px; left: 50%; transform: translateX(-50%); }
+.photo3 { left: -70px; top: 50%; transform: translateY(-50%); }
+.photo4 { right: -70px; top: 50%; transform: translateY(-50%); }
+
+/* texto */
+.texto {
+    position: absolute;
+    bottom: -120px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+}
+
+/* botão música */
+.music-btn {
+    position: absolute;
+    bottom: -180px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.music-btn:hover {
+    background: #ff1e4d;
+    transform: translateX(-50%) scale(1.1);
+}
